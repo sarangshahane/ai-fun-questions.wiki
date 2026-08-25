@@ -17,13 +17,32 @@ If you are setting the plugin up for the first time, these four pages are the wh
 
 The plugin does not include an AI. You point it at one, and you pay for — or self-host — whatever you point it at. Three are supported:
 
-| Provider | Best when |
-|---|---|
-| **Ollama** | You want nothing to leave your network. Runs on your own hardware, no API key, no per-question cost. |
-| **OpenAI-compatible** | You want good jokes with the least setup and are happy to pay per request. Works with any endpoint speaking the OpenAI chat-completions API. |
-| **Hugging Face** | You already have a Hugging Face token and want hosted inference. |
+- **[[Set up Ollama]]** — nothing leaves your network. Runs on your own hardware, no API key, no per-question cost.
+- **[[Set up an OpenAI-compatible Provider]]** — the least setup, and you pay per request. Works with any endpoint speaking the OpenAI chat-completions API.
+- **[[Set up Hugging Face]]** — hosted inference with a Hugging Face token.
 
-Setup pages for each are being written next.
+## Running it in production
+
+- **[[Keeping API Keys Out of the Database]]** — the two `wp-config.php` constants, and why
+- **[[Rate Limits Explained]]** — the two generation limits and how to change them
+- **[[Running Behind Cloudflare or a CDN]]** — read this before going live behind a proxy
+- **[[What It Costs to Run]]** — one API call per page view, and how to keep the bill down
+
+## When something is wrong
+
+- **[[Error Messages Reference]]** — every message, its cause, and the fix
+- **[[Please Wait Before Requesting Another Question]]** — three quite different causes
+- **[[Could Not Generate a Question]]** — how to find the real error behind the fallback
+
+## Privacy and security
+
+- **[[What the Plugin Stores]]** — and what it never stores
+- **[[How the Punchline Stays Hidden]]** — why the answer is not in the page source
+
+## Extending it
+
+- **[[Filters Reference]]** — the three filters and two constants
+- **[[Adding a Custom AI Provider]]** — the interface and where to register it
 
 ## Quick reference
 

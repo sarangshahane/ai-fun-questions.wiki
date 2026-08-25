@@ -8,19 +8,25 @@
 - [[Adding the Widget to Your Site]]
 
 **Provider setup**
-- _Ollama — coming next_
-- _OpenAI-compatible — coming next_
-- _Hugging Face — coming next_
+- [[Set up Ollama]]
+- [[Set up an OpenAI-compatible Provider]]
+- [[Set up Hugging Face]]
 
 **Running it**
-- _API keys in wp-config_
-- _Rate limits_
-- _Behind a CDN_
-- _What it costs_
+- [[Keeping API Keys Out of the Database]]
+- [[Rate Limits Explained]]
+- [[Running Behind Cloudflare or a CDN]]
+- [[What It Costs to Run]]
 
 **Troubleshooting**
-- _Error messages_
+- [[Error Messages Reference]]
+- [[Please Wait Before Requesting Another Question]]
+- [[Could Not Generate a Question]]
 
-**Privacy**
-- _What is stored_
-- _How the punchline stays hidden_
+**Privacy and security**
+- [[What the Plugin Stores]]
+- [[How the Punchline Stays Hidden]]
+
+**Extending**
+- [[Filters Reference]]
+- [[Adding a Custom AI Provider]]
